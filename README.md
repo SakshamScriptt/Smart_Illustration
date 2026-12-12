@@ -47,7 +47,7 @@ flowchart LR
 ## 📁 Project Structure & File Details
 
 ```text
-Text_to_Visual/
+Smart_Illustration/
 ├── app.py                     # Main Streamlit UI, caching, KPI cards, history & orchestration
 ├── engine/
 │   └── query_processor.py     # LogicEngine: prompt builder, JSON parser, Pandas executor & AI insights
@@ -94,8 +94,8 @@ Text_to_Visual/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/SakshamScriptt/Text_to_Visual.git
-cd Text_to_Visual
+git clone https://github.com/SakshamScriptt/Smart_Illustration.git
+cd Smart_Illustration
 ```
 
 ### 2. Create and activate a virtual environment
