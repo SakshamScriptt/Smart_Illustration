@@ -1,4 +1,4 @@
-# 📊 Text to Visual
+# 📊 Smart Illustration
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://texttovisual-gwmjdhmumk5ogxw4mgqjpg.streamlit.app/)
 

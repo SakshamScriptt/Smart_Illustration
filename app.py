@@ -10,7 +10,7 @@ from assets.charts import ChartLibrary
 from engine.query_processor import LogicEngine
 
 # Page Config
-st.set_page_config(page_title="Text to Visual", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Smart Illustration", page_icon="📊", layout="wide")
 
 MODEL_OPTIONS = [
     "gemini-3.1-flash-lite",
@@ -180,7 +180,7 @@ init_session_state()
 
 # Sidebar
 with st.sidebar:
-    st.markdown("## 📊 Text to Visual")
+    st.markdown("## 📊 Smart Illustration")
     st.markdown("---")
     st.markdown("### 🔑 API & Model")
     api_key_input = st.text_input(
@@ -251,7 +251,7 @@ with st.sidebar:
             st.rerun()
 
 # Main Layout
-st.title("📊 Text to Visual")
+st.title("📊 Smart Illustration")
 st.subheader("Ask questions in plain English. Get instant charts and insights.")
 
 if "df" in st.session_state:
